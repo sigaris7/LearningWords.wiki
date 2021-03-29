@@ -8,3 +8,7 @@ First, click on the "Coding" top menu. We will develop a list from which we choo
 
 Example: for Polish I choose utf-8.Until we select the coding, we will not be able to select a text file with a flash database. Next, in the "Load file" section, click the "Load" icon. We will open a window in which we indicate a file with a database of our words. This is a plain text file. In the folder with the program is the default database "Words.txt", containing 4 words from the Polish-English dictionary. After that, the first word will be displayed. It is a random word. In addition, it is randomly selected whether to display a word or its translation.
 
+![LearningWords_2_0_0__3](https://user-images.githubusercontent.com/59264673/112877136-b0426e00-90c6-11eb-8dc1-d77a93b3f79e.jpg)
+
+When we guess the meaning of words, click "Check" or press the Enter key on your keyboard. After that, the missing word or translation from the database will be displayed.
+

@@ -5,3 +5,7 @@ Welcome to the LearningWords wiki.
 [Installation](https://github.com/sigaris7/LearningWords/wiki/Installation)
 
 
+
+[Usage](https://github.com/sigaris7/LearningWords/wiki/Usage)
+
+

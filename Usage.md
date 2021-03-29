@@ -12,3 +12,6 @@ Example: for Polish I choose utf-8.Until we select the coding, we will not be ab
 
 When we guess the meaning of words, click "Check" or press the Enter key on your keyboard. After that, the missing word or translation from the database will be displayed.
 
+![LearningWords_2_0_0__4](https://user-images.githubusercontent.com/59264673/112877207-c6502e80-90c6-11eb-8867-7e8913d8d5bb.jpg)
+
+The footer of the program displays the numerator of guessed words from program start, and the number of words in the loaded database. In order to close the program, click on the cross icon in the upper right corner.
